@@ -1,0 +1,238 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+* {
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+body {
+   font-family: "Inter", sans-serif;
+   min-height: 100vh;
+
+   background-image: linear-gradient(
+      rgba(0, 16, 45, 0.32),
+      rgba(0, 16, 45, 0.1)),
+      url("./assets/mountain-background-image.png");
+
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+}
+
+.wrapper {
+   min-height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   padding: 20px;
+}
+
+.login-card {
+   width: 100%;
+   max-width: 420px;
+   padding: 40px;
+
+   background: rgba(255, 255, 255, 0.12);
+   backdrop-filter: blur(20px);
+   -webkit-backdrop-filter: blur(20px);
+
+   border: 1px solid rgba( 255, 255, 255, 0.25);
+   border-radius: 25px;
+
+   box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.login-header {
+   text-align: center;
+   margin-bottom: 20px;
+}
+
+.login-header h1 {
+   color: #fff;
+   font-size: 28px;
+   font-weight: 700;
+   margin-bottom: 10px;
+}
+
+.login-header p {
+   color: rgba(255, 255, 255, 0.75);
+   font-size: 14px;
+   line-height: 1.5;
+}
+
+.input-group {
+   margin-bottom: 22px;
+}
+
+.input-group label {
+   display: block;
+   color: #fff;
+   font-size: 14px;
+   font-weight: 500;
+   margin-bottom: 9px;
+}
+
+.input-group input {
+   width: 100%;
+   padding: 14px 16px;
+   padding-left: 40px;
+
+   background: rgba(255, 255, 255, 0.12);
+   border: 1px solid rgba( 255, 255, 255, 0.25);
+   border-radius: 10px;
+
+   outline: none;
+   color: #fff;
+   font-size: 14px;
+
+   transition: all 0.3s ease;
+}
+.input-group input::placeholder {
+   color: rgba(255, 255, 255, 0.55);
+}
+
+.input-group input:focus {
+   border-color: #b9a5ff;
+   background: rgba(255, 255, 255, 0.18);
+   box-shadow: 0 0 0 3px rgba(185, 165, 255, 0.15);
+}
+
+.input-wrapper {
+   position: relative;
+}
+.input-icon {
+   position: absolute;
+   left: 15px;
+   top: 50%;
+   transform: translateY(-50%);
+   color: rgba(255,255, 255,0.7);
+   font-size: 16px;
+   pointer-events: none;
+}
+
+#password {
+   padding-right: 44px;
+}
+
+.form-options {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   margin-bottom: 25px;
+}
+
+.remember-me {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+   color: rgba(255, 255, 255, 0.7);
+   font-size: 13px;
+   cursor: pointer;
+}
+
+.remember-me input {
+   accent-color: #a78bfa;
+   cursor: pointer;
+}
+.forgot-password {
+   color: #d8c9ff;
+   font-size: 13px;
+   text-decoration: none;
+   transition: all 0.3s ease;
+}
+.forgot-password:hover {
+   color: #fff;
+   text-decoration: underline;
+}
+
+.login-button {
+   width: 100%;
+   padding: 14px;
+
+   background: linear-gradient(135deg, #8b5cf6, #6366f1);
+
+   border: none;
+   border-radius: 10px;
+
+   color: #fff;
+   font-size: 15px;
+   font-weight: 600;
+
+   cursor: pointer;
+   transition: all 0.3s ease;
+}
+.login-button:hover {
+   transform: translateY(-2px);
+   box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4);
+}
+.login-button:active {
+   transform: translateY(0);
+}
+
+.social-login {
+   margin-top: 25px;
+   text-align: center;
+   margin-bottom: 16px;
+}
+.social-divider {
+   display: flex;
+   align-items: center;
+   gap: 15px;
+   margin-bottom: 16px;
+}
+.social-divider::before,
+.social-divider::after {
+   content: "";
+   flex: 1;
+   height: 1px;
+   background: rgba(255, 255, 255, 0.3);
+}
+
+.social-divider span {
+   color: rgba(255, 255, 255,0.75);
+   font-size: 11px;
+   font-weight: 500;
+   letter-spacing: 1px;
+   white-space: nowrap;
+}
+
+.social-buttons {
+   display: flex;
+   gap: 12px;
+}
+.social-button {
+   flex: 1;
+   padding: 12px;
+   background: rgba(255, 255, 255, 0.1);
+   border: 1px solid rgba(255, 255, 255, 0.25);
+   border-radius: 10px;
+   color: #fff;
+   cursor: pointer;
+   font-size: 14px;
+   transition: all 0.3s ease;
+}
+.social-button:hover {
+   background: rgba(255, 255, 255, 0.3);
+   border-color: rgba(255, 255, 255, 0.5);
+   transform: translateY(-2px);
+}
+
+.signup-link {
+   margin-top: 25px;
+   text-align: center;
+}
+.signup-link p {
+   color: rgba(255, 255, 255, 0.75);
+   font-size: 13px;
+}
+.signup-link a {
+   color: #c3badb;
+   font-weight: 500;
+   text-decoration: none;
+   transition: color 0.3s ease;
+}
+.signup-link a:hover {
+   color: #fff;
+   text-decoration: underline;
+}
