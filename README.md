@@ -34,6 +34,10 @@ glassmorphism-login-page/
 └── README.md
 ```
 
+💻 Preview
+
+![Glassmorphism Login Page](assets/login-page-preview.png.png)
+
 🚀 How to Run
 
 1. Download or clone this repository.
