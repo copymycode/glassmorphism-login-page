@@ -48,7 +48,7 @@ glassmorphism-login-page/
 
 Watch the complete project tutorial on Copy My Code:
 
-[YouTube Video Link – Coming Soon]
+[Glassmorphism Login Page Using HTML & CSS] (https://youtu.be/WubsD3tkz1I)
 
 📌 About Copy My Code
 
